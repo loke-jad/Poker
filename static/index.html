@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hi Joe</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      font-family: 'Georgia', serif;
+    }
+
+    .card {
+      text-align: center;
+      padding: 60px 80px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .suit-row {
+      font-size: 2rem;
+      letter-spacing: 0.5rem;
+      margin-bottom: 24px;
+      opacity: 0.6;
+    }
+
+    h1 {
+      font-size: 5rem;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 0 0 40px rgba(229, 185, 100, 0.6);
+      letter-spacing: 0.05em;
+    }
+
+    h1 span {
+      color: #e5b964;
+    }
+
+    .subtitle {
+      margin-top: 16px;
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.4);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="suit-row">♠ ♥ ♦ ♣</div>
+    <h1>Hi, <span>Joe</span>!</h1>
+    <p class="subtitle">Welcome to the table</p>
+  </div>
+</body>
+</html>
